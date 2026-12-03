@@ -6,6 +6,9 @@ O AIRCONTROL usa a webcam para reconhecer gestos da mão em tempo real e transfo
 
 Projeto desenvolvido para a disciplina de Linguagem de Programação (Fatec Rio Claro), usando **MediaPipe** e **OpenCV**.
 
+Demostração em video: 
+https://github.com/user-attachments/assets/977f67f8-4820-4b71-9ffb-9b8d42b21752
+
 ---
 
 ## O que ele faz
